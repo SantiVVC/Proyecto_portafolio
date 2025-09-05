@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Portafolio VVC</title>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">Mi Portafolio</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#Inicio">Inicio</a></li>
+        <li><a href="#acerca">Acerca de mi</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+         <div class="hamburguesa" id="hamburguesa">☰</div>
+      </ul>
+
+    </nav>
+  </header>
+
+  <section id="Inicio" class="inicio">
+    <h1 id="Titulo-inicial"> ¡Hola! Soy Santiago Vasquez Varela Campos</h1>
+    <h4 id="subtitulo-inicial">Soy un estudiante de 6to año de medicina, resido en Paysandú, Uruguay. Fanatico del
+      rugby,
+      del deporte, y actualmente incursionandome en la programacion.</h4>
+    <a href="#contacto" class="btn">Contáctame</a>
+  </section>
+
+  <section id="acerca" class="acerca">
+    <h2 class="subtitulos">Acerca de Mí</h2>
+    <div class="acerca-container">
+      <img src="img/fotocv.jpg" alt="Foto de perfil">
+      <p>
+        Nací el 25 de junio de 2007, en Paysandú, tengo 18 años, vivo con mis padres, y tengo 3 hermanos,
+        soy el menor de la familia. Actualmente curso 6to año de medicina, y planeo continuar mis estudios terciarios en
+        la universidad de Medicina de Montevideo, aunque uno nunca sabe lo que depara el futuro.
+      </p>
+    </div>
+  </section>
+
+
+
+  <section id="habilidades" class="habilidades">
+    <h2 class="subtitulos">Mis Habilidades</h2>
+    <div class="skill">
+      <p>HTML</p>
+      <div class="progress">
+        <div class="progress-bar1"></div>
+        <span class="progress-number">90%</span>
+      </div>
+    </div>
+    <div class="skill">
+      <p>CSS</p>
+      <div class="progress">
+        <div class="progress-bar2"></div>
+        <span class="progress-number">75%</span>
+      </div>
+
+    </div>
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="progress">
+        <div class="progress-bar3"></div>
+        <span class="progress-number">50%</span>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <section id="proyectos" class="proyectos">
+    <h2 class="subtitulos"> Mis Proyectos como hincha</h2>
+
+    <div class="proyectos-container">
+      <div class="card">
+        <h3 class="clubess">La historia del Trebol</h3>
+        <p>Todo lo que debes saber sobre los inicios del bicampeon uruguayo del rugby, el club más grande del interior,
+          el Trebol.</p>
+        <a href="trebol.html">Ver página</a>
+      </div>
+
+      <div class="card">
+        <h3 class="clubess">Los titulos de Estudiantil</h3>
+        <p>El tetracampeon del interior, goza de ese sobrenombre por una buena razón, entra al link para saber lo que
+          hace grande al Estudiantil Sanducero F.C.</p>
+        <a href="estudiantil.html">Ver proyecto</a>
+      </div>
+
+      <div class="card">
+        <h3 class="clubess">La locura manya</h3>
+        <p>Las mejores postales del Club Atletico Peñarol, a lo largo de los años.</p>
+        <a href="penarol.html">Ver Fotos</a>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+<h1 class="subtitulos" id="subqnoanda">Contáctame</h1>
+  <section id="contacto">
+    
+    <div class="contacto-container">
+
+      <!-- IZQUIERDA: tu info -->
+
+      
+      <div class="info">
+        <div class="cajacont">
+        <strong class="contactt">Email:</strong>
+        <div>s.vasquezvarela25@gmail.com</div>
+      </div>
+        <div class="cajacont">
+        <strong class="contactt">Teléfono:</strong>
+        <div>+598 98 659 197</div>
+        </div>
+        
+        <div class="cajacont">
+        <strong class="contactt">Ubicación:</strong>
+        <div> Paysandú, Uruguay</div>
+        </div>
+      </div>
+
+
+
+
+
+    </div>
+
+    <!-- DERECHA: el formulario -->
+    <div class="formulario">
+      <form id="formulario">
+        <p>
+          <label for="nombre" class="contactt">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+        </p>
+
+        <p>
+          <label for="email" class="contactt">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Tu email">
+        </p>
+
+        <p>
+          <label for="mensaje" class="contactt">Mensaje:</label><br>
+          <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje..."></textarea>
+        </p>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+  <footer>
+    <p>&copy; 2025 Mi Portafolio - Santiago Vasquez Varela - Todos los derechos reservados - ¡A las Ordenes! </p>
+  </footer>
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>

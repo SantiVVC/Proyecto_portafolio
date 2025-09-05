@@ -1,0 +1,340 @@
+* {margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+font-size: 20px;
+}
+
+html {
+  scroll-padding-top: 120px;
+  scroll-behavior:smooth;
+}
+
+
+
+header {
+  background-color: rgb(62, 148, 254);
+  width: 100%;
+  padding: 3rem;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index:1000;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+.nav-links li a {
+  color: white;
+  text-decoration: underline;
+}
+
+.logo {
+  color: black;
+  font-weight: bold
+
+}
+.hamburguesa {
+  display: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.inicio {background-color: rgb(13, 101, 173);
+ text-align: center;
+  padding: 5rem 2rem;
+  background: linear-gradient(to right, #0d6efd, #2a9df4);
+  color: white;
+}
+
+
+ .btn {
+  background-color: black;
+  margin-top: 2rem;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  
+}
+
+#subtitulo-inicial {
+  padding-top: 1rem;
+  font-weight: lighter;
+}
+
+#Titulo-inicial {
+  font-style: italic;
+  font-size: 35px ;
+}
+
+
+
+
+
+
+
+
+
+
+
+.acerca {
+  padding: 2rem 2rem;
+  
+}
+.acerca-container {
+  max-width: 50%;
+  margin:auto;
+  text-align: center;
+}
+.acerca img {
+
+  width: 500px;
+  height: 530px;
+  border-radius: 50%;
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+}
+.subtitulos {
+  padding-bottom: 1rem;
+  font-family:'Times New Roman', Times, serif;
+  text-decoration: underline;
+  font-size: 40px;
+  
+}
+
+
+
+
+
+
+
+
+
+.habilidades {
+  background: rgb(225, 224, 224);
+  padding: 3rem 2rem;
+}
+.skill {
+  background-color: #f1f1f1;   /* el color de la “cajita” */
+  padding: 1rem;              /* espacio interno */
+  margin-bottom: 1rem;        /* separación entre cajitas */
+  border-radius: 8px;         /* esquinas redondeadas */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* sombrita sutil */
+}
+.progress {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px; /* separa la barra del número */
+  width: 100%;
+  height: 20px;
+  background: #000623;
+  border-radius: 10px;
+}
+
+.progress-bar1 {
+  height: 100%;
+  background: rgb(43, 140, 236);
+  width: 90%;
+  border-radius: 10px;
+  transition: width 2s ease;
+}
+.progress-bar2 {
+  height: 100%;
+  background: rgb(43, 140, 236);
+  width: 75%;
+  border-radius: 10px;
+  transition: width 2s ease;
+}
+.progress-bar3 {
+  height: 100%;
+  background: rgb(43, 140, 236);
+  width: 50%;
+  border-radius: 10px;
+  transition: width 2s ease;
+}
+
+.progress-number {
+  font-size: 25px;
+  color: rgb(43, 140, 236);
+  font-weight: bold;
+}
+
+.progress-bar1:hover,
+.progress-bar2:hover,
+.progress-bar3:hover {
+  transform: scaleY(1.2); /* la hace crecer hacia arriba */
+  transition: transform 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+.proyectos {
+  padding: 3rem 2rem;
+}
+.proyectos-container {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.card a {
+  display: inline-block;
+  margin-top: 1rem;
+  color:rgb(43, 140, 236);  
+  text-decoration: underline
+}
+.clubess { 
+  color: #0d6efd;
+}
+
+
+
+
+
+
+
+
+
+
+#subqnoanda {
+  padding-left: 2.1rem;
+ background-color: rgb(225, 224, 224);
+width: 100%;
+}
+
+#contacto {
+  display: flex;             /* pone info y formulario uno al lado del otro */
+  justify-content: center; 
+  align-items: flex-start;   /* arriba alineado */
+  padding: 20px;
+  gap: 30px;                 /* espacio entre columnas */
+  font-family: Arial, sans-serif;
+  background-color: rgb(225, 224, 224);
+}
+
+/* Columna izquierda */
+.info {
+  flex: 1;
+  
+}
+
+.contactt {
+  color: #0d6efd;
+}
+
+.cajacont {
+  background-color: #f1f1f1;
+  padding: 1rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  margin-left: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 800px;
+  margin-right: 2rem;
+}
+
+
+/* Columna derecha */
+.formulario {
+  flex: 1;
+  max-width: 800px;   
+  margin-right: 2rem;       /* que no se haga demasiado ancho */
+}
+
+/* Estilo del formulario */
+form {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+form p {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;            /* que quede arriba del input */
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;               /* que ocupen todo el ancho disponible */
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 100px;             /* altura básica */
+  resize: vertical;          /* se puede estirar para abajo */
+}
+
+button {
+  background-color: steelblue;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: dodgerblue;
+}
+
+
+
+
+
+
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: white;
+}
